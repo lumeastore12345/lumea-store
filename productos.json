@@ -4,7 +4,7 @@
   "marca": "Michael Kors",
   "cat": "Correas",
   "desc": "Blanco con monograma MK y hebilla circular dorada.",
-  "foto": "fotos/p01.jpg",
+  "foto": "p01.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -13,7 +13,7 @@
   "marca": "Michael Kors",
   "cat": "Carteras",
   "desc": "Negra con tachas doradas y correa de hombro.",
-  "foto": "fotos/p02.jpg",
+  "foto": "p02.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -22,7 +22,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Beige con logo G, cadena con dijes y correa desmontable.",
-  "foto": "fotos/p03.jpg",
+  "foto": "p03.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -31,7 +31,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Marrón con logo G y franja central.",
-  "foto": "fotos/p04.jpg",
+  "foto": "p04.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -40,7 +40,7 @@
   "marca": "Coach",
   "cat": "Carteras",
   "desc": "Negro con herrajes dorados y bolsillo con cierre.",
-  "foto": "fotos/p05.jpg",
+  "foto": "p05.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -49,7 +49,7 @@
   "marca": "Michael Kors",
   "cat": "Correas",
   "desc": "Blanco con monograma MK y hebilla dorada.",
-  "foto": "fotos/p06.jpg",
+  "foto": "p06.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -58,7 +58,7 @@
   "marca": "Michael Kors",
   "cat": "Correas",
   "desc": "Negro con monograma MK y hebilla dorada.",
-  "foto": "fotos/p07.jpg",
+  "foto": "p07.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -67,7 +67,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Gris con logo G, cadena con dijes y correa desmontable.",
-  "foto": "fotos/p08.jpg",
+  "foto": "p08.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -76,7 +76,7 @@
   "marca": "Adidas",
   "cat": "Carteras",
   "desc": "Verde oliva con asas y correa cruzada.",
-  "foto": "fotos/p09.jpg",
+  "foto": "p09.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -85,7 +85,7 @@
   "marca": "Kipling",
   "cat": "Mochilas",
   "desc": "Negra con detalles blancos.",
-  "foto": "fotos/p10.jpg",
+  "foto": "p10.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -94,7 +94,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Beige con logo G y correa ancha.",
-  "foto": "fotos/p11.jpg",
+  "foto": "p11.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -103,7 +103,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Rosa con logo G y correa extra.",
-  "foto": "fotos/p12.jpg",
+  "foto": "p12.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -112,7 +112,7 @@
   "marca": "Calvin Klein",
   "cat": "Carteras",
   "desc": "Beige con monograma CK y correa marrón.",
-  "foto": "fotos/p13.jpg",
+  "foto": "p13.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -121,7 +121,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Carteras",
   "desc": "Verde con asa de cadena dorada.",
-  "foto": "fotos/p14.jpg",
+  "foto": "p14.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -130,7 +130,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Gris con logo G, incluye cartera pequeña.",
-  "foto": "fotos/p15.jpg",
+  "foto": "p15.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -139,7 +139,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Carteras",
   "desc": "Negro con monograma y franja tricolor.",
-  "foto": "fotos/p16.jpg",
+  "foto": "p16.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -148,7 +148,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Guinda en gamuza y cuero con cadena dorada.",
-  "foto": "fotos/p17.jpg",
+  "foto": "p17.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -157,7 +157,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Mochilas",
   "desc": "Azul y blanca con monograma TH.",
-  "foto": "fotos/p18.jpg",
+  "foto": "p18.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -166,7 +166,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Carteras",
   "desc": "Azul marino con tapa y cadena dorada.",
-  "foto": "fotos/p19.jpg",
+  "foto": "p19.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -175,7 +175,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Negra con logo G y correa ajustable.",
-  "foto": "fotos/p20.jpg",
+  "foto": "p20.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -184,7 +184,7 @@
   "marca": "Guess",
   "cat": "Billeteras",
   "desc": "Set en caja de regalo, blanco con logo G.",
-  "foto": "fotos/p21.jpg",
+  "foto": "p21.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -193,7 +193,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Guinda con logo en relieve y cadena dorada.",
-  "foto": "fotos/p22.jpg",
+  "foto": "p22.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -202,7 +202,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Carteras",
   "desc": "Beige con monograma TH y correa marrón.",
-  "foto": "fotos/p23.jpg",
+  "foto": "p23.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -211,7 +211,7 @@
   "marca": "Star Wars",
   "cat": "Mochilas",
   "desc": "Mochila mini en rojo con diseño de casco y emblema.",
-  "foto": "fotos/p24.jpg",
+  "foto": "p24.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -220,7 +220,7 @@
   "marca": "Kipling",
   "cat": "Mochilas",
   "desc": "Beige con bolsillo frontal y llavero de mono.",
-  "foto": "fotos/p25.jpg",
+  "foto": "p25.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -229,7 +229,7 @@
   "marca": "Kipling",
   "cat": "Mochilas",
   "desc": "Azul marino con solapa y bolsillos laterales.",
-  "foto": "fotos/p26.jpg",
+  "foto": "p26.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -238,7 +238,7 @@
   "marca": "Guess",
   "cat": "Mochilas",
   "desc": "Negra con logo y monedero a juego.",
-  "foto": "fotos/p27.jpg",
+  "foto": "p27.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -247,7 +247,7 @@
   "marca": "",
   "cat": "Carteras",
   "desc": "Marrón en gamuza con solapa y correa de cuero.",
-  "foto": "fotos/p28.jpg",
+  "foto": "p28.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -256,7 +256,7 @@
   "marca": "Guess",
   "cat": "Carteras",
   "desc": "Rosa palo con logo G y correa larga.",
-  "foto": "fotos/p29.jpg",
+  "foto": "p29.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -265,7 +265,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Mochilas",
   "desc": "Monograma TH con franja azul y base azul marino.",
-  "foto": "fotos/p30.jpg",
+  "foto": "p30.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -274,7 +274,7 @@
   "marca": "Tommy Hilfiger",
   "cat": "Carteras",
   "desc": "Negra con logo TH y correa con cadena.",
-  "foto": "fotos/p31.jpg",
+  "foto": "p31.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -283,7 +283,7 @@
   "marca": "Kipling",
   "cat": "Otros",
   "desc": "Plateada metálica con bolsillo frontal.",
-  "foto": "fotos/p32.jpg",
+  "foto": "p32.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -292,7 +292,7 @@
   "marca": "Kipling",
   "cat": "Otros",
   "desc": "Dorada metálica con bolsillo frontal.",
-  "foto": "fotos/p33.jpg",
+  "foto": "p33.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -301,7 +301,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Azul marino con llavero de mono y correa ajustable.",
-  "foto": "fotos/p34.jpg",
+  "foto": "p34.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -310,7 +310,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Rosa metálico con tres cierres y correa ajustable.",
-  "foto": "fotos/p35.jpg",
+  "foto": "p35.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -319,7 +319,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Negra con estampado y pompón.",
-  "foto": "fotos/p36.jpg",
+  "foto": "p36.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -328,7 +328,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Dorada metálica con correa ancha y llavero.",
-  "foto": "fotos/p37.jpg",
+  "foto": "p37.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -337,7 +337,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Plateada perlada con correa ajustable.",
-  "foto": "fotos/p38.jpg",
+  "foto": "p38.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -346,7 +346,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Plateada con llavero de mono y correa ajustable.",
-  "foto": "fotos/p39.jpg",
+  "foto": "p39.jpg",
   "precio": 0,
   "disp": 1
  },
@@ -355,7 +355,7 @@
   "marca": "Kipling",
   "cat": "Carteras",
   "desc": "Lila metálico con solapa y pompón.",
-  "foto": "fotos/p40.jpg",
+  "foto": "p40.jpg",
   "precio": 0,
   "disp": 1
  }

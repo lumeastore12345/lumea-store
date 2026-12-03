@@ -2,5 +2,5 @@ LUMEA STORE - como actualizar
 
 Cambiar un precio: abre productos.json en GitHub, toca el lapiz (editar), cambia el numero de "precio" (ej. "precio": 120), baja y toca Commit changes. En 1-2 minutos se actualiza la pagina.
 Marcar agotado: cambia "disp": 1 por "disp": 0.
-Agregar producto: sube la foto a la carpeta fotos (Add file > Upload files) y copia un bloque { ... } de productos.json, pegalo con una coma al final del anterior y cambia los datos y el nombre de la foto.
+Agregar producto: sube la foto al repositorio (Add file > Upload files, queda junto a index.html) y copia un bloque { ... } de productos.json, pegalo con una coma al final del anterior y cambia los datos y el nombre de la foto.
 Cuidado: no borres comas ni comillas; si algo se rompe, la pagina dice "No se pudo cargar el catalogo".
