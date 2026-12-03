@@ -1,0 +1,362 @@
+[
+ {
+  "nombre": "Cinturón reversible",
+  "marca": "Michael Kors",
+  "cat": "Correas",
+  "desc": "Blanco con monograma MK y hebilla circular dorada.",
+  "foto": "fotos/p01.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera con tachas",
+  "marca": "Michael Kors",
+  "cat": "Carteras",
+  "desc": "Negra con tachas doradas y correa de hombro.",
+  "foto": "fotos/p02.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Set cartera con cadena de charms",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Beige con logo G, cadena con dijes y correa desmontable.",
+  "foto": "fotos/p03.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Tote con franja",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Marrón con logo G y franja central.",
+  "foto": "fotos/p04.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Tote con bolsillo frontal",
+  "marca": "Coach",
+  "cat": "Carteras",
+  "desc": "Negro con herrajes dorados y bolsillo con cierre.",
+  "foto": "fotos/p05.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cinturón monograma",
+  "marca": "Michael Kors",
+  "cat": "Correas",
+  "desc": "Blanco con monograma MK y hebilla dorada.",
+  "foto": "fotos/p06.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cinturón monograma negro",
+  "marca": "Michael Kors",
+  "cat": "Correas",
+  "desc": "Negro con monograma MK y hebilla dorada.",
+  "foto": "fotos/p07.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Set cartera con cadena de charms",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Gris con logo G, cadena con dijes y correa desmontable.",
+  "foto": "fotos/p08.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Bolso tote",
+  "marca": "Adidas",
+  "cat": "Carteras",
+  "desc": "Verde oliva con asas y correa cruzada.",
+  "foto": "fotos/p09.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila",
+  "marca": "Kipling",
+  "cat": "Mochilas",
+  "desc": "Negra con detalles blancos.",
+  "foto": "fotos/p10.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody con tapa",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Beige con logo G y correa ancha.",
+  "foto": "fotos/p11.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera hobo",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Rosa con logo G y correa extra.",
+  "foto": "fotos/p12.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody con tapa",
+  "marca": "Calvin Klein",
+  "cat": "Carteras",
+  "desc": "Beige con monograma CK y correa marrón.",
+  "foto": "fotos/p13.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera con cadena",
+  "marca": "Tommy Hilfiger",
+  "cat": "Carteras",
+  "desc": "Verde con asa de cadena dorada.",
+  "foto": "fotos/p14.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Tote con cartera pequeña",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Gris con logo G, incluye cartera pequeña.",
+  "foto": "fotos/p15.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Tote con franja",
+  "marca": "Tommy Hilfiger",
+  "cat": "Carteras",
+  "desc": "Negro con monograma y franja tricolor.",
+  "foto": "fotos/p16.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera con correa",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Guinda en gamuza y cuero con cadena dorada.",
+  "foto": "fotos/p17.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila monograma",
+  "marca": "Tommy Hilfiger",
+  "cat": "Mochilas",
+  "desc": "Azul y blanca con monograma TH.",
+  "foto": "fotos/p18.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera con cadena",
+  "marca": "Tommy Hilfiger",
+  "cat": "Carteras",
+  "desc": "Azul marino con tapa y cadena dorada.",
+  "foto": "fotos/p19.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera de hombro",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Negra con logo G y correa ajustable.",
+  "foto": "fotos/p20.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Set billetera y monedero",
+  "marca": "Guess",
+  "cat": "Billeteras",
+  "desc": "Set en caja de regalo, blanco con logo G.",
+  "foto": "fotos/p21.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera con cadena",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Guinda con logo en relieve y cadena dorada.",
+  "foto": "fotos/p22.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera de hombro monograma",
+  "marca": "Tommy Hilfiger",
+  "cat": "Carteras",
+  "desc": "Beige con monograma TH y correa marrón.",
+  "foto": "fotos/p23.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila Star Wars",
+  "marca": "Star Wars",
+  "cat": "Mochilas",
+  "desc": "Mochila mini en rojo con diseño de casco y emblema.",
+  "foto": "fotos/p24.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila con solapa",
+  "marca": "Kipling",
+  "cat": "Mochilas",
+  "desc": "Beige con bolsillo frontal y llavero de mono.",
+  "foto": "fotos/p25.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila grande",
+  "marca": "Kipling",
+  "cat": "Mochilas",
+  "desc": "Azul marino con solapa y bolsillos laterales.",
+  "foto": "fotos/p26.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila con monedero",
+  "marca": "Guess",
+  "cat": "Mochilas",
+  "desc": "Negra con logo y monedero a juego.",
+  "foto": "fotos/p27.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera de hombro de gamuza",
+  "marca": "",
+  "cat": "Carteras",
+  "desc": "Marrón en gamuza con solapa y correa de cuero.",
+  "foto": "fotos/p28.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody rectangular",
+  "marca": "Guess",
+  "cat": "Carteras",
+  "desc": "Rosa palo con logo G y correa larga.",
+  "foto": "fotos/p29.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Mochila monograma",
+  "marca": "Tommy Hilfiger",
+  "cat": "Mochilas",
+  "desc": "Monograma TH con franja azul y base azul marino.",
+  "foto": "fotos/p30.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera baguette",
+  "marca": "Tommy Hilfiger",
+  "cat": "Carteras",
+  "desc": "Negra con logo TH y correa con cadena.",
+  "foto": "fotos/p31.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Funda para laptop",
+  "marca": "Kipling",
+  "cat": "Otros",
+  "desc": "Plateada metálica con bolsillo frontal.",
+  "foto": "fotos/p32.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Funda para laptop",
+  "marca": "Kipling",
+  "cat": "Otros",
+  "desc": "Dorada metálica con bolsillo frontal.",
+  "foto": "fotos/p33.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody doble bolsillo",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Azul marino con llavero de mono y correa ajustable.",
+  "foto": "fotos/p34.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody tres cierres",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Rosa metálico con tres cierres y correa ajustable.",
+  "foto": "fotos/p35.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody con pompón",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Negra con estampado y pompón.",
+  "foto": "fotos/p36.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody con solapa",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Dorada metálica con correa ancha y llavero.",
+  "foto": "fotos/p37.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody doble bolsillo",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Plateada perlada con correa ajustable.",
+  "foto": "fotos/p38.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Cartera media luna",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Plateada con llavero de mono y correa ajustable.",
+  "foto": "fotos/p39.jpg",
+  "precio": 0,
+  "disp": 1
+ },
+ {
+  "nombre": "Crossbody con pompón",
+  "marca": "Kipling",
+  "cat": "Carteras",
+  "desc": "Lila metálico con solapa y pompón.",
+  "foto": "fotos/p40.jpg",
+  "precio": 0,
+  "disp": 1
+ }
+]
