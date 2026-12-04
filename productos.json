@@ -5,7 +5,7 @@
   "cat": "Correas",
   "desc": "Blanco con monograma MK y hebilla circular dorada.",
   "foto": "p01.jpg",
-  "precio": 0,
+  "precio": 190,
   "disp": 1
  },
  {
@@ -23,7 +23,7 @@
   "cat": "Carteras",
   "desc": "Beige con logo G, cadena con dijes y correa desmontable.",
   "foto": "p03.jpg",
-  "precio": 0,
+  "precio": 239.5,
   "disp": 1
  },
  {
@@ -32,7 +32,7 @@
   "cat": "Carteras",
   "desc": "Marrón con logo G y franja central.",
   "foto": "p04.jpg",
-  "precio": 0,
+  "precio": 318,
   "disp": 1
  },
  {
@@ -41,7 +41,7 @@
   "cat": "Carteras",
   "desc": "Negro con herrajes dorados y bolsillo con cierre.",
   "foto": "p05.jpg",
-  "precio": 0,
+  "precio": 1155,
   "disp": 1
  },
  {
@@ -50,7 +50,7 @@
   "cat": "Correas",
   "desc": "Blanco con monograma MK y hebilla dorada.",
   "foto": "p06.jpg",
-  "precio": 0,
+  "precio": 190,
   "disp": 1
  },
  {
@@ -59,7 +59,7 @@
   "cat": "Correas",
   "desc": "Negro con monograma MK y hebilla dorada.",
   "foto": "p07.jpg",
-  "precio": 0,
+  "precio": 190,
   "disp": 1
  },
  {
@@ -77,7 +77,7 @@
   "cat": "Carteras",
   "desc": "Verde oliva con asas y correa cruzada.",
   "foto": "p09.jpg",
-  "precio": 0,
+  "precio": 197.5,
   "disp": 1
  },
  {
@@ -86,7 +86,7 @@
   "cat": "Mochilas",
   "desc": "Negra con detalles blancos.",
   "foto": "p10.jpg",
-  "precio": 0,
+  "precio": 350,
   "disp": 1
  },
  {
@@ -95,7 +95,7 @@
   "cat": "Carteras",
   "desc": "Beige con logo G y correa ancha.",
   "foto": "p11.jpg",
-  "precio": 0,
+  "precio": 246.5,
   "disp": 1
  },
  {
@@ -104,7 +104,7 @@
   "cat": "Carteras",
   "desc": "Rosa con logo G y correa extra.",
   "foto": "p12.jpg",
-  "precio": 0,
+  "precio": 230,
   "disp": 1
  },
  {
@@ -113,7 +113,7 @@
   "cat": "Carteras",
   "desc": "Beige con monograma CK y correa marrón.",
   "foto": "p13.jpg",
-  "precio": 0,
+  "precio": 250,
   "disp": 1
  },
  {
@@ -122,7 +122,7 @@
   "cat": "Carteras",
   "desc": "Verde con asa de cadena dorada.",
   "foto": "p14.jpg",
-  "precio": 0,
+  "precio": 211.5,
   "disp": 1
  },
  {
@@ -131,7 +131,7 @@
   "cat": "Carteras",
   "desc": "Gris con logo G, incluye cartera pequeña.",
   "foto": "p15.jpg",
-  "precio": 0,
+  "precio": 267.5,
   "disp": 1
  },
  {
@@ -140,7 +140,7 @@
   "cat": "Carteras",
   "desc": "Negro con monograma y franja tricolor.",
   "foto": "p16.jpg",
-  "precio": 0,
+  "precio": 232.5,
   "disp": 1
  },
  {
@@ -149,7 +149,7 @@
   "cat": "Carteras",
   "desc": "Guinda en gamuza y cuero con cadena dorada.",
   "foto": "p17.jpg",
-  "precio": 0,
+  "precio": 225.5,
   "disp": 1
  },
  {
@@ -158,7 +158,7 @@
   "cat": "Mochilas",
   "desc": "Azul y blanca con monograma TH.",
   "foto": "p18.jpg",
-  "precio": 0,
+  "precio": 225.5,
   "disp": 1
  },
  {
@@ -176,7 +176,7 @@
   "cat": "Carteras",
   "desc": "Negra con logo G y correa ajustable.",
   "foto": "p20.jpg",
-  "precio": 0,
+  "precio": 236,
   "disp": 1
  },
  {
@@ -185,7 +185,7 @@
   "cat": "Billeteras",
   "desc": "Set en caja de regalo, blanco con logo G.",
   "foto": "p21.jpg",
-  "precio": 0,
+  "precio": 222,
   "disp": 1
  },
  {
@@ -194,7 +194,7 @@
   "cat": "Carteras",
   "desc": "Guinda con logo en relieve y cadena dorada.",
   "foto": "p22.jpg",
-  "precio": 0,
+  "precio": 243,
   "disp": 1
  },
  {
@@ -203,7 +203,7 @@
   "cat": "Carteras",
   "desc": "Beige con monograma TH y correa marrón.",
   "foto": "p23.jpg",
-  "precio": 0,
+  "precio": 197.5,
   "disp": 1
  },
  {
@@ -212,7 +212,7 @@
   "cat": "Mochilas",
   "desc": "Mochila mini en rojo con diseño de casco y emblema.",
   "foto": "p24.jpg",
-  "precio": 0,
+  "precio": 222,
   "disp": 1
  },
  {
@@ -221,7 +221,7 @@
   "cat": "Mochilas",
   "desc": "Beige con bolsillo frontal y llavero de mono.",
   "foto": "p25.jpg",
-  "precio": 0,
+  "precio": 222,
   "disp": 1
  },
  {
@@ -230,7 +230,7 @@
   "cat": "Mochilas",
   "desc": "Azul marino con solapa y bolsillos laterales.",
   "foto": "p26.jpg",
-  "precio": 0,
+  "precio": 230,
   "disp": 1
  },
  {
@@ -239,7 +239,7 @@
   "cat": "Mochilas",
   "desc": "Negra con logo y monedero a juego.",
   "foto": "p27.jpg",
-  "precio": 0,
+  "precio": 285,
   "disp": 1
  },
  {
@@ -248,7 +248,7 @@
   "cat": "Carteras",
   "desc": "Marrón en gamuza con solapa y correa de cuero.",
   "foto": "p28.jpg",
-  "precio": 0,
+  "precio": 197.5,
   "disp": 1
  },
  {
@@ -257,7 +257,7 @@
   "cat": "Carteras",
   "desc": "Rosa palo con logo G y correa larga.",
   "foto": "p29.jpg",
-  "precio": 0,
+  "precio": 230,
   "disp": 1
  },
  {
@@ -266,7 +266,7 @@
   "cat": "Mochilas",
   "desc": "Monograma TH con franja azul y base azul marino.",
   "foto": "p30.jpg",
-  "precio": 0,
+  "precio": 229,
   "disp": 1
  },
  {
@@ -275,7 +275,7 @@
   "cat": "Carteras",
   "desc": "Negra con logo TH y correa con cadena.",
   "foto": "p31.jpg",
-  "precio": 0,
+  "precio": 190.5,
   "disp": 1
  },
  {
@@ -284,7 +284,7 @@
   "cat": "Otros",
   "desc": "Plateada metálica con bolsillo frontal.",
   "foto": "p32.jpg",
-  "precio": 0,
+  "precio": 190,
   "disp": 1
  },
  {
@@ -293,7 +293,7 @@
   "cat": "Otros",
   "desc": "Dorada metálica con bolsillo frontal.",
   "foto": "p33.jpg",
-  "precio": 0,
+  "precio": 190,
   "disp": 1
  },
  {
@@ -302,7 +302,7 @@
   "cat": "Carteras",
   "desc": "Azul marino con llavero de mono y correa ajustable.",
   "foto": "p34.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  },
  {
@@ -311,7 +311,7 @@
   "cat": "Carteras",
   "desc": "Rosa metálico con tres cierres y correa ajustable.",
   "foto": "p35.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  },
  {
@@ -320,7 +320,7 @@
   "cat": "Carteras",
   "desc": "Negra con estampado y pompón.",
   "foto": "p36.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  },
  {
@@ -329,7 +329,7 @@
   "cat": "Carteras",
   "desc": "Dorada metálica con correa ancha y llavero.",
   "foto": "p37.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  },
  {
@@ -338,7 +338,7 @@
   "cat": "Carteras",
   "desc": "Plateada perlada con correa ajustable.",
   "foto": "p38.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  },
  {
@@ -347,7 +347,7 @@
   "cat": "Carteras",
   "desc": "Plateada con llavero de mono y correa ajustable.",
   "foto": "p39.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  },
  {
@@ -356,7 +356,7 @@
   "cat": "Carteras",
   "desc": "Lila metálico con solapa y pompón.",
   "foto": "p40.jpg",
-  "precio": 0,
+  "precio": 180,
   "disp": 1
  }
 ]
